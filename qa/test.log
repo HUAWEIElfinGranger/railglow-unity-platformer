@@ -1,0 +1,44 @@
+  hop 1 launch=1 dash=0 foot=35 x=108.50 y=184 lit=1
+  hop 2 launch=40 dash=0 foot=74 x=187.25 y=162 lit=2
+  hop 3 launch=79 dash=0 foot=120 x=266.00 y=181 lit=2
+  hop 4 launch=125 dash=0 foot=157 x=340.25 y=150 lit=3
+  hop 5 launch=162 dash=0 foot=199 x=425.75 y=144 lit=3
+L1 t=199 boosts=0 no_dash_fall=0 no_jump_fall=37
+  hop 1 launch=1 dash=0 foot=35 x=108.75 y=155 lit=1
+  hop 2 launch=40 dash=55 foot=90 x=214.00 y=176 lit=2
+  hop 3 launch=95 dash=0 foot=128 x=288.25 y=146 lit=2
+  hop 4 launch=133 dash=0 foot=174 x=367.00 y=160 lit=3
+  hop 5 launch=179 dash=0 foot=212 x=439.00 y=130 lit=3
+L2 t=212 boosts=1 no_dash_fall=61 no_jump_fall=39
+  hop 1 launch=1 dash=15 foot=41 x=136.00 y=174 lit=1
+  hop 2 launch=46 dash=0 foot=79 x=212.50 y=146 lit=2
+  hop 3 launch=84 dash=0 foot=126 x=293.50 y=168 lit=2
+  hop 4 launch=131 dash=145 foot=172 x=394.25 y=141 lit=3
+  hop 5 launch=177 dash=0 foot=214 x=457.25 y=134 lit=3
+L3 t=214 boosts=2 no_dash_fall=22 no_jump_fall=22
+  hop 1 launch=1 dash=16 foot=40 x=344.75 y=161 lit=1
+  hop 2 launch=45 dash=0 foot=77 x=270.50 y=129 lit=2
+  hop 3 launch=82 dash=0 foot=126 x=185.00 y=167 lit=2
+  hop 4 launch=131 dash=143 foot=170 x=88.75 y=129 lit=3
+  hop 5 launch=175 dash=0 foot=216 x=21.25 y=148 lit=3
+L4 t=216 boosts=2 no_dash_fall=23 no_jump_fall=45
+  hop 1 launch=1 dash=0 foot=42 x=110.00 y=179 lit=1
+  hop 2 launch=47 dash=61 foot=84 x=213.00 y=134 lit=2
+  hop 3 launch=89 dash=103 foot=140 x=316.00 y=167 lit=2
+  hop 4 launch=145 dash=0 foot=175 x=385.75 y=128 lit=3
+  hop 5 launch=180 dash=0 foot=217 x=457.75 y=117 lit=3
+L5 t=217 boosts=2 no_dash_fall=67 no_jump_fall=42
+  hop 1 launch=1 dash=14 foot=37 x=349.25 y=159 lit=1
+  hop 2 launch=42 dash=0 foot=74 x=284.00 y=126 lit=2
+  hop 3 launch=79 dash=92 foot=131 x=183.25 y=164 lit=2
+  hop 4 launch=136 dash=0 foot=168 x=115.75 y=133 lit=3
+  hop 5 launch=173 dash=185 foot=213 x=21.75 y=101 lit=3
+L6 t=213 boosts=3 no_dash_fall=21 no_jump_fall=21
+118/118 PASS. 1271 ticks / 10 dashes / 8 crumbling pads / 42 gate controls
+Trace L1 : 199 steps verified. Shifted dashes won 0/0.
+Trace L2 : 212 steps verified. Shifted dashes won 6/6.
+Trace L3 : 214 steps verified. Shifted dashes won 12/12.
+Trace L4 : 216 steps verified. Shifted dashes won 12/12.
+Trace L5 : 217 steps verified. Shifted dashes won 12/12.
+Trace L6 : 213 steps verified. Shifted dashes won 18/18.
+PASS 1271 records / all 60 shifted dashes

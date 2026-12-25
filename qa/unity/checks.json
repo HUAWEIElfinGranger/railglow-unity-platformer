@@ -1,0 +1,60 @@
+[
+  {
+    "stage": "reference-verify",
+    "exit": 0,
+    "markers": [
+      "RAILGLOW_EDITOR_PASS : scene loaded, 118 checks, 480x270 prepared"
+    ],
+    "seconds": 9.51,
+    "editor_version_verified": true,
+    "errors": 0
+  },
+  {
+    "stage": "starter-play",
+    "exit": 0,
+    "markers": [
+      "RAIL_PLAY_BEGIN starter 2022.3.62f3",
+      "RAIL_PLAY_ENTERED starter",
+      "RAIL_LIVE_FRAME starter 5",
+      "RAIL_ROUTE starter 1 ticks=199 relays=3 falls=0",
+      "RAIL_PLAY_PASS starter ticks=199 textures=3 falls=0"
+    ],
+    "seconds": 8.45,
+    "editor_version_verified": true,
+    "errors": 0
+  },
+  {
+    "stage": "reference-build",
+    "exit": 0,
+    "markers": [
+      "RAILGLOW_BUILD_PASS errors=0 warnings=0"
+    ],
+    "seconds": 11.09,
+    "editor_version_verified": true,
+    "errors": 0
+  },
+  {
+    "stage": "player-startup",
+    "scene_ready": true,
+    "player_sha256": "f5f73d8616a2500e0fb0223d83774e2d7f6a74c1bbdad772f4fefc9bf5812036"
+  },
+  {
+    "stage": "reference-play",
+    "exit": 0,
+    "markers": [
+      "RAIL_PLAY_BEGIN reference 2022.3.62f3",
+      "RAIL_PLAY_ENTERED reference",
+      "RAIL_LIVE_FRAME reference 5",
+      "RAIL_ROUTE reference 1 ticks=199 relays=3 falls=0",
+      "RAIL_ROUTE reference 2 ticks=212 relays=3 falls=0",
+      "RAIL_ROUTE reference 3 ticks=214 relays=3 falls=0",
+      "RAIL_ROUTE reference 4 ticks=216 relays=3 falls=0",
+      "RAIL_ROUTE reference 5 ticks=217 relays=3 falls=0",
+      "RAIL_ROUTE reference 6 ticks=213 relays=3 falls=0",
+      "RAIL_PLAY_PASS reference ticks=1271 textures=13 falls=0"
+    ],
+    "seconds": 5.23,
+    "editor_version_verified": true,
+    "errors": 0
+  }
+]
